@@ -1,0 +1,23 @@
+# 备份与临时文件
+*.bak
+*.bak-*
+*.tmp
+*.swp
+*~
+
+# 未入库的模型文件（体积大，见 docs/MODELS.md）
+models/
+*.onnx
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.code-workspace
+
+# 本地验证中间产物
+_*.html
+_总定稿整图-缩略核对.png
+verify_*.html
+chrome_shot_*/

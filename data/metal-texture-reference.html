@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>号牌金属质感配色代码 · 流光塑世定稿</title>
+<style>
+  :root{
+    --page:#0d1118; --card:#151d2b; --line:#26364f; --txt:#e8eef8; --sub:#9fb6d6; --acc:#7fd4a8; --code:#0b1220;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--page);color:var(--txt);font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;line-height:1.6;padding:28px 20px 80px}
+  h1{font-size:26px;margin:0 0 6px}
+  h2{font-size:19px;margin:34px 0 12px;padding-left:10px;border-left:4px solid var(--acc)}
+  h3{font-size:15px;margin:20px 0 8px;color:var(--sub)}
+  .lead{color:var(--sub);font-size:14px;margin:0 0 22px}
+  .wrap{max-width:1120px;margin:0 auto}
+  table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0 18px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left}
+  th{background:#1b2740;color:#cfe0f6}
+  td code{color:#ffd479}
+  .sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px;border:1px solid #0006}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:16px 0}
+  .stage{background:#070b12;border:1px solid #1c2942;border-radius:10px;padding:22px 16px;overflow:auto;display:flex;justify-content:center}
+
+  /* ============ 以下 .plate 系列为可复制的核心代码 ============ */
+  .plate{
+    --w:880px; --h:280px; --radius:20px; --border:7px;
+    --bg-top:#ffffff; --bg-mid:#9de3ae; --bg-bot:#00c550;
+    --ink:#0b0b0b; --border-color:#16181c;
+    --brush-a:.055; --brush-b:.0633; --sheen-a:.15; --sheen-b:.05;
+    --band-a:.09; --hi-a:.38; --side-a:.24;
+    width:var(--w); height:var(--h); flex:0 0 auto;
+    border-radius:var(--radius); border:var(--border) solid var(--border-color);
+    position:relative; overflow:hidden; color:var(--ink);
+    display:flex; align-items:center; justify-content:center;
+    font-weight:800; font-size:96px; letter-spacing:6px;
+    box-shadow:
+      0 -2px 24px rgba(160,196,255,.34),
+      0 30px 46px rgba(0,0,0,.86),
+      0 13px 16px rgba(0,0,0,.60),
+      0 3px 3px rgba(0,0,0,.72);
+    background:
+      linear-gradient(120deg, transparent 34%, rgba(255,255,255,var(--sheen-a)) 46%, rgba(255,255,255,var(--sheen-b)) 53%, transparent 62%),
+      linear-gradient(to bottom, transparent 16%, rgba(255,255,255,var(--band-a)) 30%, transparent 44%),
+      linear-gradient(to bottom, rgba(255,255,255,var(--hi-a)), transparent 16%),
+      linear-gradient(to right, rgba(255,255,255,var(--side-a)), transparent 5%),
+      linear-gradient(to top, rgba(0,0,0,.22), transparent 14%),
+      linear-gradient(to left, rgba(0,0,0,.16), transparent 5%),
+      repeating-linear-gradient(to bottom, rgba(255,255,255,var(--brush-a)) 0 2px, rgba(0,0,0,var(--brush-b)) 2px 4px),
+      linear-gradient(to bottom, var(--bg-top) 0%, var(--bg-mid) 38%, var(--bg-bot) 100%);
+  }
+  .plate.yellow{
+    --bg-top:#f5a911; --bg-mid:#f5a911; --bg-bot:#f5a911;
+    --ink:#141414; --border-color:#17181c;
+    --brush-a:.035; --brush-b:.0403; --sheen-a:.05; --sheen-b:.02; --band-a:.03; --hi-a:.38; --side-a:.24;
+  }
+  .plate.blue{
+    --bg-top:#032080; --bg-mid:#021e7e; --bg-bot:#011b7a;
+    --ink:#fdfdff; --border-color:#eef2f9;
+    --brush-a:.055; --brush-b:.0633; --sheen-a:.15; --sheen-b:.05; --band-a:.09; --hi-a:.05; --side-a:.05;
+  }
+  .plate.greenLarge{
+    --w:960px; --h:280px; --radius:20px; --border:7px;
+    --ink:#101010; --border-color:#16181c;
+    --brush-a:.055; --brush-b:.0633; --sheen-a:.15; --sheen-b:.05; --band-a:.09; --hi-a:.38; --side-a:.24;
+    background:#f5a911; justify-content:flex-start; padding-left:300px; font-size:78px;
+  }
+  .plate.greenLarge .green-zone{
+    position:absolute; left:274px; top:20px; right:20px; bottom:20px;
+    background:#80ff4c; border-radius:20px; z-index:0;
+  }
+  .plate.greenLarge::after{
+    content:''; position:absolute; inset:0; z-index:1; pointer-events:none;
+    background:
+      linear-gradient(120deg, transparent 34%, rgba(255,255,255,.15) 46%, rgba(255,255,255,.05) 53%, transparent 62%),
+      linear-gradient(to bottom, transparent 16%, rgba(255,255,255,.09) 30%, transparent 44%),
+      linear-gradient(to bottom, rgba(255,255,255,.38), transparent 16%),
+      linear-gradient(to right, rgba(255,255,255,.24), transparent 5%),
+      linear-gradient(to top, rgba(0,0,0,.22), transparent 14%),
+      linear-gradient(to left, rgba(0,0,0,.16), transparent 5%),
+      repeating-linear-gradient(to bottom, rgba(255,255,255,.055) 0 2px, rgba(0,0,0,.0633) 2px 4px);
+  }
+  .plate.greenLarge .txt{position:relative;z-index:2}
+  /* ============ 可复制核心代码结束 ============ */
+
+  pre{background:var(--code);border:1px solid var(--line);border-radius:8px;padding:14px 16px;overflow:auto;font-size:12.5px;line-height:1.55;color:#cfe0f6;margin:10px 0}
+  pre .k{color:#ff9d7a} pre .v{color:#ffd479} pre .c{color:#6f86a8} pre .s{color:#8ce6a8}
+  .tag{display:inline-block;background:#1d2c47;color:#9fd0ff;border:1px solid #2b4570;border-radius:20px;padding:2px 12px;font-size:12px;margin-right:8px}
+  .note{font-size:13px;color:var(--sub);background:#121b2b;border-left:3px solid var(--acc);padding:8px 12px;border-radius:0 6px 6px 0;margin:10px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>号牌金属质感配色代码</h1>
+  <p class="lead">摘自《流光塑世》最终定稿（2026-12-10）。全部为定稿实测值，可直接复制到任意网页/Canvas 渲染环境。1mm = 2px；440mm 牌 = 880×280px，480mm 牌 = 960×280px，圆角 10mm = 20px，边框 3.4mm ≈ 7px。</p>
+
+  <h2>一、色值速查表</h2>
+  <table>
+    <tr><th>号牌</th><th>底色 bg</th><th>顶部 bg2</th><th>中部 mid</th><th>字 ink</th><th>边框 border</th></tr>
+    <tr><td><span class="sw" style="background:#00c550"></span>新能源小型（绿）</td><td><code>#00c550</code></td><td><code>#ffffff</code></td><td><code>#9de3ae</code></td><td><code>#0b0b0b</code></td><td><code>#16181c</code></td></tr>
+    <tr><td><span class="sw" style="background:#80ff4c"></span>新能源大型（绿区）</td><td><code>#80ff4c</code>（纯色）</td><td>—</td><td>—</td><td><code>#101010</code></td><td><code>#16181c</code></td></tr>
+    <tr><td><span class="sw" style="background:#f5a911"></span>新能源大型（黄底）</td><td><code>#f5a911</code>（纯色）</td><td>—</td><td>—</td><td>同上</td><td>同上</td></tr>
+    <tr><td><span class="sw" style="background:#f5a911"></span>燃油黄牌</td><td><code>#f5a911</code></td><td><code>#f5a911</code></td><td><code>#f5a911</code>（纯色）</td><td><code>#141414</code></td><td><code>#17181c</code></td></tr>
+    <tr><td><span class="sw" style="background:#011b7a"></span>燃油蓝牌</td><td><code>#011b7a</code></td><td><code>#032080</code></td><td><code>#021e7e</code></td><td><code>#fdfdff</code></td><td><code>#eef2f9</code></td></tr>
+  </table>
+  <div class="note">金属质感不是靠换色值，而是靠固定的叠加层（拉丝 + 斜向反光 + 顶部反光带 + 顶/侧高光 + 底/侧暗角 + 四层悬浮阴影）。浅底（黄牌，亮度&gt;150）与深底（绿牌/蓝牌）用不同 alpha；蓝牌的顶部/左侧高光额外压低到 .05。</div>
+
+  <h2>二、CSS 版本（网页直接复制）</h2>
+
+  <div class="card">
+    <h3><span class="tag">新能源小型 · 绿</span>渐变绿 + 全套金属质感</h3>
+    <div class="stage"><div class="plate">粤AD12345</div></div>
+    <pre><code>&lt;div class="plate"&gt;粤AD12345&lt;/div&gt;
+
+.plate{
+  --w:880px; --h:280px; --radius:20px; --border:7px;
+  --bg-top:#ffffff; --bg-mid:#9de3ae; --bg-bot:#00c550;
+  --ink:#0b0b0b; --border-color:#16181c;
+  --brush-a:.055; --brush-b:.0633; --sheen-a:.15; --sheen-b:.05;
+  --band-a:.09; --hi-a:.38; --side-a:.24;
+  width:var(--w); height:var(--h);
+  border-radius:var(--radius); border:var(--border) solid var(--border-color);
+  position:relative; color:var(--ink);
+  display:flex; align-items:center; justify-content:center;
+  font-weight:800; font-size:96px;
+  box-shadow:
+    0 -2px 24px rgba(160,196,255,.34),
+    0 30px 46px rgba(0,0,0,.86),
+    0 13px 16px rgba(0,0,0,.60),
+    0 3px 3px rgba(0,0,0,.72);
+  background:
+    linear-gradient(120deg, transparent 34%, rgba(255,255,255,var(--sheen-a)) 46%, rgba(255,255,255,var(--sheen-b)) 53%, transparent 62%),
+    linear-gradient(to bottom, transparent 16%, rgba(255,255,255,var(--band-a)) 30%, transparent 44%),
+    linear-gradient(to bottom, rgba(255,255,255,var(--hi-a)), transparent 16%),
+    linear-gradient(to right, rgba(255,255,255,var(--side-a)), transparent 5%),
+    linear-gradient(to top, rgba(0,0,0,.22), transparent 14%),
+    linear-gradient(to left, rgba(0,0,0,.16), transparent 5%),
+    repeating-linear-gradient(to bottom, rgba(255,255,255,var(--brush-a)) 0 2px, rgba(0,0,0,var(--brush-b)) 2px 4px),
+    linear-gradient(to bottom, var(--bg-top) 0%, var(--bg-mid) 38%, var(--bg-bot) 100%);
+}</code></pre>
+  </div>
+
+  <div class="card">
+    <h3><span class="tag">燃油黄牌 · 纯色</span>明亮橙黄 #f5a911（浅底参数）</h3>
+    <div class="stage"><div class="plate yellow">京A·12345</div></div>
+    <pre><code>/* 在 .plate 基础上只覆盖这组变量即可 */
+.plate.yellow{
+  --bg-top:#f5a911; --bg-mid:#f5a911; --bg-bot:#f5a911;
+  --ink:#141414; --border-color:#17181c;
+  --brush-a:.035; --brush-b:.0403;   /* 浅底拉丝更弱 */
+  --sheen-a:.05; --sheen-b:.02;      /* 浅底斜反光更弱 */
+  --band-a:.03;                       /* 浅底顶部反光更弱 */
+  --hi-a:.38; --side-a:.24;
+}</code></pre>
+  </div>
+
+  <div class="card">
+    <h3><span class="tag">燃油蓝牌 · 深蓝渐变</span>高光压低（蓝牌专属）</h3>
+    <div class="stage"><div class="plate blue">粤B·D12345</div></div>
+    <pre><code>/* 在 .plate 基础上只覆盖这组变量即可 */
+.plate.blue{
+  --bg-top:#032080; --bg-mid:#021e7e; --bg-bot:#011b7a;
+  --ink:#fdfdff; --border-color:#eef2f9;
+  --brush-a:.055; --brush-b:.0633;   /* 深底拉丝 */
+  --sheen-a:.15; --sheen-b:.05;      /* 深底斜反光 */
+  --band-a:.09;
+  --hi-a:.05; --side-a:.05;          /* 蓝牌专属：顶/侧高光压到 .05 */
+}</code></pre>
+  </div>
+
+  <div class="card">
+    <h3><span class="tag">新能源大型 · 黄绿双拼</span>整牌黄 + 绿圆角矩形</h3>
+    <div class="stage"><div class="plate greenLarge"><div class="green-zone"></div><span class="txt">京AD12345</span></div></div>
+    <pre><code>&lt;div class="plate greenLarge"&gt;&lt;div class="green-zone"&gt;&lt;/div&gt;&lt;span class="txt"&gt;京AD12345&lt;/span&gt;&lt;/div&gt;
+
+.plate.greenLarge{
+  --w:960px; --h:280px; --radius:20px; --border:7px;
+  --ink:#101010; --border-color:#16181c;
+  --brush-a:.055; --brush-b:.0633; --sheen-a:.15; --sheen-b:.05;
+  --band-a:.09; --hi-a:.38; --side-a:.24;
+  background:#f5a911;              /* 整牌黄底 */
+}
+.plate.greenLarge .green-zone{
+  position:absolute;
+  left:274px; top:20px; right:20px; bottom:20px;  /* 左缘=圆标中心137mm；上/下/右各留10mm黄过渡 */
+  background:#80ff4c; border-radius:20px;         /* 绿区四角圆角10mm */
+  z-index:0;
+}
+/* 质感层用 ::after 盖在黄底+绿区之上（去掉底色渐变层）；文字用 z-index:2 压在最上 */
+.plate.greenLarge::after{
+  content:''; position:absolute; inset:0; z-index:1; pointer-events:none;
+  background:
+    linear-gradient(120deg, transparent 34%, rgba(255,255,255,.15) 46%, rgba(255,255,255,.05) 53%, transparent 62%),
+    linear-gradient(to bottom, transparent 16%, rgba(255,255,255,.09) 30%, transparent 44%),
+    linear-gradient(to bottom, rgba(255,255,255,.38), transparent 16%),
+    linear-gradient(to right, rgba(255,255,255,.24), transparent 5%),
+    linear-gradient(to top, rgba(0,0,0,.22), transparent 14%),
+    linear-gradient(to left, rgba(0,0,0,.16), transparent 5%),
+    repeating-linear-gradient(to bottom, rgba(255,255,255,.055) 0 2px, rgba(0,0,0,.0633) 2px 4px);
+}
+.plate.greenLarge .txt{position:relative;z-index:2}</code></pre>
+    <div class="note">双拼牌的质感叠加层用 <code>::after</code> 盖在黄底和绿区之上（不含底色渐变层，避免盖掉黄绿配色），绿区本身保持纯色 <code>#80ff4c</code>，文字用 <code>z-index:2</code> 压在质感层之上。数值与前 3 张的深底参数一致。</div>
+  </div>
+
+  <h2>三、Canvas 2D 版本（精确复现，参数化）</h2>
+  <p class="lead">如需像素级复现，直接用这一段函数。参数 <code>light</code>=浅底（黄牌填 true），<code>blue</code>=蓝牌专属高光。</p>
+  <pre><code>// 金属质感底色（画在牌面裁剪内）
+function drawPlateMetal(ctx, x, y, w, h, c, o){
+  o=o||{}; var light=!!o.light, blue=!!o.blue;
+  // 1) 底色渐变
+  var base=ctx.createLinearGradient(0,y,0,y+h);
+  base.addColorStop(0,c.bg2); base.addColorStop(.38,c.mid||c.bg2); base.addColorStop(1,c.bg);
+  ctx.fillStyle=base; ctx.fillRect(x,y,w,h);
+  // 2) 水平金属拉丝：每2px明暗交替，周期4px
+  var ba=light?.035:.055;
+  for(var i=0;i&lt;h;i+=2){
+    ctx.fillStyle=(i%4===0)?'rgba(255,255,255,'+ba+')':'rgba(0,0,0,'+(ba*1.15)+')';
+    ctx.fillRect(x,y+i,w,1);
+  }
+  // 3) 斜向反光带
+  var sh=ctx.createLinearGradient(x,y,x+w*.55,y+h);
+  sh.addColorStop(0,'rgba(255,255,255,0)'); sh.addColorStop(.34,'rgba(255,255,255,0)');
+  sh.addColorStop(.46,'rgba(255,255,255,'+(light?.05:.15)+')');
+  sh.addColorStop(.53,'rgba(255,255,255,'+(light?.02:.05)+')');
+  sh.addColorStop(.62,'rgba(255,255,255,0)'); sh.addColorStop(1,'rgba(255,255,255,0)');
+  ctx.fillStyle=sh; ctx.fillRect(x,y,w,h);
+  // 4) 顶部反光带
+  var bd=ctx.createLinearGradient(0,y+h*.16,0,y+h*.44);
+  bd.addColorStop(0,'rgba(255,255,255,0)');
+  bd.addColorStop(.5,'rgba(255,255,255,'+(light?.03:.09)+')');
+  bd.addColorStop(1,'rgba(255,255,255,0)');
+  ctx.fillStyle=bd; ctx.fillRect(x,y+h*.16,w,h*.28);
+  // 5) 顶部高光
+  var hi=ctx.createLinearGradient(0,y,0,y+h*.16);
+  hi.addColorStop(0,'rgba(255,255,255,'+(blue?.05:.38)+')'); hi.addColorStop(1,'rgba(255,255,255,0)');
+  ctx.fillStyle=hi; ctx.fillRect(x,y,w,h*.16);
+  // 6) 底部暗角
+  var ds=ctx.createLinearGradient(0,y+h*.86,0,y+h);
+  ds.addColorStop(0,'rgba(0,0,0,0)'); ds.addColorStop(1,'rgba(0,0,0,.22)');
+  ctx.fillStyle=ds; ctx.fillRect(x,y+h*.86,w,h*.14);
+  // 7) 左高光 / 右暗角
+  var lh=ctx.createLinearGradient(x,0,x+w*.05,0);
+  lh.addColorStop(0,'rgba(255,255,255,'+(blue?.05:.24)+')'); lh.addColorStop(1,'rgba(255,255,255,0)');
+  ctx.fillStyle=lh; ctx.fillRect(x,y,w*.05,h);
+  var rs=ctx.createLinearGradient(x+w*.95,0,x+w,0);
+  rs.addColorStop(0,'rgba(0,0,0,0)'); rs.addColorStop(1,'rgba(0,0,0,.16)');
+  ctx.fillStyle=rs; ctx.fillRect(x+w*.95,y,w*.05,h);
+}
+
+// 四层悬浮阴影：在画底色之前，沿牌面路径依次填充
+function plateShadow(ctx, pathFn){
+  [[ 'rgba(160,196,255,.34)',24,-2 ],
+   [ 'rgba(0,0,0,.86)',46,30 ],
+   [ 'rgba(0,0,0,.60)',16,13 ],
+   [ 'rgba(0,0,0,.72)',3,3 ]].forEach(function(L){
+    ctx.save(); ctx.shadowColor=L[0]; ctx.shadowBlur=L[1]; ctx.shadowOffsetY=L[2];
+    ctx.fillStyle='#000'; pathFn(ctx); ctx.fill(); ctx.restore();
+  });
+}
+
+// —— 调用示例 ——
+// 新能源小型绿（深底）
+drawPlateMetal(ctx,0,0,880,280,{bg:'#00c550',bg2:'#ffffff',mid:'#9de3ae'},{light:false});
+// 燃油黄牌（浅底纯色）
+drawPlateMetal(ctx,0,0,880,280,{bg:'#f5a911',bg2:'#f5a911',mid:'#f5a911'},{light:true});
+// 燃油蓝牌（深底 + 蓝牌专属高光）
+drawPlateMetal(ctx,0,0,880,280,{bg:'#011b7a',bg2:'#032080',mid:'#021e7e'},{light:false,blue:true});</code></pre>
+
+  <div class="note">大型新能源黄绿双拼的 Canvas 做法：先 <code>fillStyle='#f5a911'; fillRect</code> 铺整牌黄，再用 <code>#80ff4c</code> 画圆角矩形（左缘 x=274px=137mm，上/下/右各留 20px=10mm，圆角半径 20px），最后把 drawPlateMetal 的 2~7 步质感层叠在两者之上；亮度判断用底绿 <code>#00a651</code>（深底参数）。</div>
+
+  <p class="lead" style="margin-top:30px">数据来源：《流光塑世-车牌清晰化.html》定稿样式定义（3710–3726 行）与底色/金属质感绘制（4250–4329 行）。色值均为最终定稿实测值，未作任何改动。</p>
+</div>
+</body>
+</html>
