@@ -10,7 +10,7 @@
 | `CHANGELOG.md` | 1386 | `41ee8939b92227d2b07284999339e53c` |
 | `CONTRIBUTING.md` | 1784 | `0e5f53bd49acc25a7fd68d44b67dc6ef` |
 | `LICENSE` | 1473 | `2bab26c773580c921b3266907fdef286` |
-| `README.md` | 13269 | `d645b1caa20d2c97a3027e43d9384765` |
+| `README.md` | 14876 | `0844a5602530c25afcff424192abb4ab` |
 | `RELEASE.md` | 2863 | `3922a7073bf6d3a79e8f4e5a72182997` |
 | `SECURITY.md` | 1695 | `ae863c2c639b4f7a349f613cdad8cab8` |
 | `data/digits.html` | 43833 | `f42c6913baea5473894bfb63af4860f8` |

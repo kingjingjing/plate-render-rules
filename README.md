@@ -9,6 +9,32 @@
 
 ---
 
+## 效果预览
+
+**全类型号牌总览（18 项 · 1:1 原始像素）** — [点击查看原图](gallery/overview/全类型号牌-总定稿完整图.png)
+
+<img src="gallery/overview/全类型号牌-总定稿完整图.png" width="520" alt="全类型号牌总览">
+
+**常用号牌单图**（[更多](gallery/single/)）
+
+| 新能源小型（绿牌） | 小型汽车（蓝牌） | 大型汽车（黄牌） |
+|:---:|:---:|:---:|
+| <img src="gallery/single/号牌单图-新能源小型-绿牌.png" width="200" alt="新能源绿牌"> | <img src="gallery/single/号牌单图-小型汽车-蓝牌.png" width="200" alt="蓝牌"> | <img src="gallery/single/号牌单图-大型汽车-黄牌.png" width="200" alt="黄牌"> |
+
+**GA36 尺寸示意图**（[说明](docs/dimensions/)）
+
+| 燃油 440×140 | 新能源 480×140 |
+|:---:|:---:|
+| <img src="docs/dimensions/燃油号牌尺寸示意图-440x140.png" width="260" alt="燃油号牌尺寸示意图"> | <img src="docs/dimensions/新能源号牌尺寸示意图-480x140.png" width="260" alt="新能源号牌尺寸示意图"> |
+
+**真实场景实拍**（[全部 7 张](gallery/real-samples/)，人脸已脱敏）
+
+| 新能源绿牌（街拍） | 蓝牌出租车（街拍） | 黄牌货车（监控） |
+|:---:|:---:|:---:|
+| <img src="gallery/real-samples/新能源绿牌-小型客车-街拍1.jpeg" width="180" alt="新能源绿牌街拍"> | <img src="gallery/real-samples/蓝牌-出租车-街拍.jpg" width="180" alt="蓝牌出租车街拍"> | <img src="gallery/real-samples/黄牌-大型货车-监控截图.jpg" width="180" alt="黄牌货车监控截图"> |
+
+---
+
 ## 用途定位：渲染 → 修复 → 再识别
 
 本项目不是单纯的样式图鉴，而是围绕**号牌图像处理全流程**组织的一套可复用资料。三个用途既独立可用，又能首尾相接：
